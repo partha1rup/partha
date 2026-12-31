@@ -1,0 +1,65 @@
+#!/usr/bin/env partha
+bhasha hinglish
+
+page banao "Partha Digital Skill"
+
+text dikhao "PARTHA DIGITAL SKILL"
+badi heading dikhao "Learn Digital Skills. Build Your Future."
+text dikhao "Practical digital skills coaching for students, creators, freelancers, and business owners. Learn step by step with clear guidance, real tools, and action-focused lessons."
+
+link banao "Apply Now"
+    jaye https://tally.so/r/NqVa6l
+    naye tab mein khule
+
+link banao "Watch on YouTube"
+    jaye https://youtube.com/@parthadigitalskill
+    naye tab mein khule
+
+link banao "Join WhatsApp Channel"
+    jaye https://whatsapp.com/channel/0029VbE5c6U2kNFi0xjxSa3c
+    naye tab mein khule
+
+section banao "What You Will Learn"
+
+card banao "Social Media and YouTube" "Skill Track" "Content planning, channel growth basics, Shorts, Reels, and audience-building systems."
+card banao "Canva and Design" "Skill Track" "Posters, thumbnails, social media creatives, and clean visual design with Canva."
+card banao "AI Tools" "Skill Track" "Use ChatGPT and modern AI tools for content, research, planning, and productivity."
+card banao "Ads and Lead Generation" "Skill Track" "Understand ads, funnels, lead forms, WhatsApp follow-up, and conversion basics."
+card banao "Affiliate and Sales" "Skill Track" "Learn offer positioning, affiliate systems, sales conversations, and closing basics."
+card banao "Freelancing" "Skill Track" "Package your skill, present your work, and start offering services with confidence."
+
+section banao "Choose Your Package"
+
+card banao "Marketing Package" "Rs 999" "Start with core marketing skills, content basics, and a clear action plan."
+card banao "Branding Package" "Rs 2,499" "Build your personal brand, profile, content identity, and trust system."
+card banao "Traffic Package" "Rs 4,999" "Learn traffic generation, lead capture, follow-up, and audience growth systems."
+card banao "Influence Package" "Rs 9,999" "Grow authority with content, positioning, community, and consistent visibility."
+card banao "Finance Package" "Rs 14,999" "Advanced digital skills pathway with deeper strategy, systems, and mentorship focus."
+
+section banao "Why Partha Digital Skill"
+
+text dikhao "Simple language. Practical steps. No confusion."
+text dikhao "You learn what to do, why it matters, and how to apply it with your phone and computer."
+text dikhao "Every lesson is built for action: learn, practice, publish, improve, and grow."
+
+button banao "Start Learning"
+    click par message dikhao "Welcome to Partha Digital Skill. Apply now and start your learning journey."
+
+section banao "Questions"
+
+card banao "Who can join?" "Answer" "Students, creators, freelancers, homemakers, job seekers, and business owners who want practical digital skills."
+card banao "What do I need?" "Answer" "A smartphone or computer, internet connection, and willingness to practice consistently."
+card banao "How do I start?" "Answer" "Click Apply Now, fill the form, and the team will guide you with the next step."
+
+section banao "Ready to Start?"
+
+text dikhao "Your skill can become your strength. Start learning today with Partha Digital Skill."
+
+link banao "Apply Now"
+    jaye https://tally.so/r/NqVa6l
+    naye tab mein khule
+
+link banao "Email Partha Digital Skill"
+    jaye mailto:parthdigitalskill@gmail.com
+
+text dikhao "Partha Digital Skill - Learn. Practice. Grow."
