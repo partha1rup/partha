@@ -1,0 +1,6 @@
+/*.partha
+  Content-Type: text/html; charset=utf-8
+/examples/*.partha
+  Content-Type: text/html; charset=utf-8
+/playground/*.partha
+  Content-Type: text/html; charset=utf-8
