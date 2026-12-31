@@ -1,0 +1,34 @@
+{
+  "name": "@parthadigitalskill/partha",
+  "version": "1.1.0",
+  "description": "Partha language: write code in simple English, Hindi, or Hinglish. Run .partha files in the browser or with Node.",
+  "license": "MIT",
+  "author": "Partha",
+  "keywords": [
+    "partha",
+    "programming-language",
+    "hinglish",
+    "hindi",
+    "compiler",
+    "playground"
+  ],
+  "main": "js/partha.js",
+  "bin": {
+    "partha": "bin/partha.js"
+  },
+  "files": [
+    "bin",
+    "js",
+    "examples",
+    "playground",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests-js/partha.test.js",
+    "playground": "node scripts/build-playground.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
