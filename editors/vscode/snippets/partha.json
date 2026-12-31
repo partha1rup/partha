@@ -1,0 +1,25 @@
+{
+  "Hello Partha": {
+    "prefix": "hello",
+    "body": ["bhasha hinglish", "", "naam ko \"${1:Partha}\" yaad rakho", "bolo \"Hello doston, main {naam} hun\""],
+    "description": "hello.partha - the first Partha program"
+  },
+  "Page": {
+    "prefix": "page",
+    "body": ["page banao \"${1:My Page}\"", "badi heading dikhao \"${2:Welcome}\"", "text dikhao \"${3:Write something simple}\""],
+    "description": "A Partha web page"
+  },
+  "Form": {
+    "prefix": "form",
+    "body": [
+      "form banao \"Your details\"",
+      "    whatsapp par bhejo \"${1:91XXXXXXXXXX}\"",
+      "    field banao \"Your Full Name\"",
+      "        type text",
+      "        placeholder \"Enter your full name\"",
+      "        zaroori hai",
+      "    submit button banao \"Submit on WhatsApp\""
+    ],
+    "description": "A WhatsApp form"
+  }
+}
