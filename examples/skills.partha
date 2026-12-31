@@ -1,0 +1,13 @@
+#!/usr/bin/env partha
+bhasha hinglish
+
+skills mein ye rakho
+    "Video Editing"
+    "Canva"
+    "AI Tools"
+
+har skill ke liye
+    bolo skill
+
+bolo skills
+bolo len(skills)
