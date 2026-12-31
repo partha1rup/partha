@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Partha",
+  "scopeName": "source.partha",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#keywords" },
+    { "include": "#numbers" },
+    { "include": "#urls" }
+  ],
+  "repository": {
+    "comments": { "patterns": [{ "name": "comment.line.number-sign.partha", "match": "#.*$" }] },
+    "strings": { "patterns": [{
+      "name": "string.quoted.double.partha",
+      "begin": "\"", "end": "\"",
+      "patterns": [{ "name": "variable.interpolation.partha", "match": "\\{[A-Za-z_][A-Za-z0-9_]*\\}" }]
+    }] },
+    "keywords": { "patterns": [{
+      "name": "keyword.control.partha",
+      "match": "\\b(bhasha|bolo|dikhao|print|show|agar|if|nahi to|else|baar dohrao|har|ke liye|yaad rakho|rakho|page banao|heading dikhao|text dikhao|link banao|button banao|section banao|card banao|form banao|field banao|choice banao|option|submit button banao|whatsapp par bhejo|jaye|naye tab mein khule|fn|struct|return|extern)\\b"
+    }] },
+    "numbers": { "patterns": [{ "name": "constant.numeric.partha", "match": "\\b\\d+(\\.\\d+)?\\b" }] },
+    "urls": { "patterns": [{ "name": "markup.underline.link.partha", "match": "(https?://|mailto:|tel:)\\S+" }] }
+  }
+}
