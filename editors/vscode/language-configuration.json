@@ -1,0 +1,14 @@
+{
+  "comments": { "lineComment": "#" },
+  "brackets": [["(", ")"], ["[", "]"], ["{", "}"]],
+  "autoClosingPairs": [
+    { "open": "(", "close": ")" },
+    { "open": "[", "close": "]" },
+    { "open": "{", "close": "}" },
+    { "open": "\"", "close": "\"" }
+  ],
+  "indentationRules": {
+    "increaseIndentPattern": "^\\s*(agar|if|nahi to|else|form banao|field banao|choice banao|link banao|button banao|.*baar dohrao|har .* ke liye|.*mein ye rakho)\\s*:?$",
+    "decreaseIndentPattern": "^\\s*(nahi to|else)\\b"
+  }
+}
