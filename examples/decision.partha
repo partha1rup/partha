@@ -1,0 +1,12 @@
+#!/usr/bin/env partha
+bhasha hinglish
+
+umar ko 20 rakho
+
+agar umar 18 ya zyada hai
+    bolo "Tum vote kar sakte ho"
+nahi to
+    bolo "Thoda wait karo"
+
+5 baar dohrao
+    bolo "Seekho, practice karo, aage badho"
