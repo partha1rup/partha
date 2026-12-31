@@ -1,0 +1,14 @@
+{
+  "name": "Partha Playground",
+  "short_name": "Partha",
+  "start_url": "playground.partha",
+  "display": "standalone",
+  "background_color": "#0b0b0f",
+  "theme_color": "#052e16",
+  "file_handlers": [
+    {
+      "action": "playground.partha",
+      "accept": { "text/x-partha": [".partha"] }
+    }
+  ]
+}
