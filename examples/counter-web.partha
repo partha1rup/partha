@@ -1,0 +1,15 @@
+#!/usr/bin/env partha
+bhasha hinglish
+
+page banao "Partha Digital Skill"
+count ko 0 rakho
+
+badi heading dikhao "Count" aur count
+text dikhao "Digital skills seekho asaan bhasha mein"
+
+link banao "Mera YouTube Channel"
+    jaye https://youtube.com/@parthadigitalskill
+    naye tab mein khule
+
+button banao "Ek Badhao"
+    click par count mein 1 jodo
