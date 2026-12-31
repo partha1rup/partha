@@ -1,1 +1,6 @@
-bolo "Namaste Duniya"
+#!/usr/bin/env partha
+bhasha hinglish
+
+naam ko "Partha" yaad rakho
+bolo "Hello doston, main {naam} hun"
+dikhao "Digital skills seekho asaan bhasha mein"
