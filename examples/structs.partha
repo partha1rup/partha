@@ -1,0 +1,14 @@
+#!/usr/bin/env partha
+struct User:
+    name: string
+    age: int = 18
+    active: bool = true
+
+extern "C" fn puts(text: string) -> int
+
+user = User("Partha")
+user.age = 25
+print(user)
+print(user.name)
+print(user.age)
+puts("Hello from C")
