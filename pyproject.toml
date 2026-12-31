@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "partha-compiler"
+version = "1.1.0"
+description = "LLVM-based compiler for the Partha language and Partha Easy Mode"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Partha" }]
+keywords = ["compiler", "llvm", "wasm", "programming-language", "hinglish"]
+
+[project.scripts]
+partha = "partha_compiler.cli:main"
+
+[tool.setuptools]
+packages = ["partha_compiler"]
+
+[tool.setuptools.package-data]
+partha_compiler = ["runtime/*"]
