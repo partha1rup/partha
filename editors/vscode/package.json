@@ -1,0 +1,27 @@
+{
+  "name": "partha-language",
+  "displayName": "Partha Language",
+  "description": "Syntax highlighting and snippets for .partha files - code in simple English, Hindi, or Hinglish.",
+  "version": "1.1.0",
+  "publisher": "parthadigitalskill",
+  "license": "MIT",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Programming Languages", "Snippets"],
+  "contributes": {
+    "languages": [{
+      "id": "partha",
+      "aliases": ["Partha", "partha"],
+      "extensions": [".partha"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "partha",
+      "scopeName": "source.partha",
+      "path": "./syntaxes/partha.tmLanguage.json"
+    }],
+    "snippets": [{
+      "language": "partha",
+      "path": "./snippets/partha.json"
+    }]
+  }
+}
