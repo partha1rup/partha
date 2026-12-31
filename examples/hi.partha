@@ -1,0 +1,78 @@
+#!/usr/bin/env partha
+bhasha hinglish
+
+page banao "Digital Platform Selection Form"
+analytics lagao "G-NS63570YDZ"
+
+badge dikhao "60-second form"
+badi heading dikhao "Digital Platform Selection Form"
+bold text dikhao "Let’s Find Out If this Platform Is Right for you 🚀"
+text dikhao "Fill out this quick 60-second form with the correct Details. Your information will be reviewed to determine whether this Online Earning opportunity is suitable for you 🙌"
+text dikhao "(Note: After submitting the form, go back to WhatsApp and type “Next” to unlock your next step!)"
+
+step dikhao "Fill the form" "Six quick questions, no auto-fill — type your own real details."
+step dikhao "Tap submit" "You go straight to our WhatsApp chat with your details ready."
+step dikhao "Press send on WhatsApp" "Then type “Next” to unlock your next step."
+
+privacy text dikhao "Your details are not stored on this page. They are shared only with us, on WhatsApp, when you press send."
+
+form banao "Your details"
+    whatsapp par bhejo "916001433476"
+    message ki pehli line "Hello, I have filled the Digital Platform Selection Form."
+    message ki aakhri line "Next"
+
+    field banao "Your Full Name"
+        type text
+        placeholder "Enter your full name"
+        kam se kam 3 akshar
+        zyada se zyada 60 akshar
+        message mein naam "Full Name"
+        galti par bolo "Please enter your full name."
+        zaroori hai
+
+    field banao "Your Age"
+        type number
+        placeholder "Enter your age"
+        umar 13 se 80 tak
+        message mein naam "Age"
+        galti par bolo "Please enter a valid age (13–80)."
+        zaroori hai
+
+    field banao "Your Location"
+        type text
+        placeholder "Enter your city or location"
+        kam se kam 2 akshar
+        zyada se zyada 60 akshar
+        message mein naam "Location"
+        galti par bolo "Please enter your city or location."
+        zaroori hai
+
+    choice banao "Gender"
+        option "Male"
+        option "Female"
+        message mein naam "Gender"
+        galti par bolo "Please select your gender."
+        zaroori hai
+
+    field banao "Your Active WhatsApp Number"
+        type whatsapp
+        hint "Use the number that is active on WhatsApp right now — your next step will come on this number."
+        placeholder "Enter your WhatsApp number"
+        zyada se zyada 13 akshar
+        message mein naam "WhatsApp Number"
+        galti par bolo "Please enter a valid 10-digit WhatsApp number."
+        zaroori hai
+
+    choice banao "Your Profession"
+        option "Student"
+        option "Job person"
+        option "Business"
+        option "Unemployed"
+        option "House Wife"
+        message mein naam "Profession"
+        galti par bolo "Please select your profession."
+        zaroori hai
+
+    submit button banao "Submit on WhatsApp"
+    submit ke baad text "Tapping submit opens our WhatsApp chat with your details ready — **just press send there**, then type **“Next”** to unlock your next step."
+    secure text dikhao "Secure form · No auto-fill · Your details stay private"
